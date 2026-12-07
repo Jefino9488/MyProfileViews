@@ -26,7 +26,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:00 AM UTC
+			2026/12/5 12:34 AM UTC
 		</td>
 		<td>
 			132
@@ -42,13 +42,13 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:47 PM UTC
+			2026/12/5 12:00 AM UTC
 		</td>
 		<td>
-			726
+			728
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/731266814/small/year.png" height="20"> 3289
+			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/731266814/small/year.png" height="20"> 3293
 		</td>
 	</tr>
 	<tr>
@@ -58,13 +58,13 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:00 AM UTC
+			2026/12/5 12:00 AM UTC
 		</td>
 		<td>
-			11229
+			11254
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/725181807/small/year.png" height="20"> 19547
+			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/725181807/small/year.png" height="20"> 19612
 		</td>
 	</tr>
 	<tr>
@@ -74,7 +74,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:00 AM UTC
+			2026/12/5 12:35 AM UTC
 		</td>
 		<td>
 			476
@@ -90,13 +90,13 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:47 PM UTC
+			2026/12/5 12:00 AM UTC
 		</td>
 		<td>
-			119
+			121
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/576673217/small/year.png" height="20"> 166
+			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/576673217/small/year.png" height="20"> 168
 		</td>
 	</tr>
 	<tr>
@@ -106,13 +106,13 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:00 AM UTC
+			2026/12/5 12:00 AM UTC
 		</td>
 		<td>
-			16192
+			16196
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/817866375/small/year.png" height="20"> 91427
+			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/817866375/small/year.png" height="20"> 91431
 		</td>
 	</tr>
 	<tr>
@@ -122,13 +122,13 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:47 PM UTC
+			2026/12/5 12:00 AM UTC
 		</td>
 		<td>
-			1106
+			1108
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/861015899/small/year.png" height="20"> 7150
+			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/861015899/small/year.png" height="20"> 7152
 		</td>
 	</tr>
 	<tr>
@@ -138,7 +138,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:47 PM UTC
+			2026/12/5 12:35 AM UTC
 		</td>
 		<td>
 			34
@@ -154,7 +154,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:47 PM UTC
+			2026/12/5 12:35 AM UTC
 		</td>
 		<td>
 			93
@@ -170,7 +170,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:35 AM UTC
 		</td>
 		<td>
 			921
@@ -186,7 +186,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:35 AM UTC
 		</td>
 		<td>
 			5
@@ -202,7 +202,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:36 AM UTC
 		</td>
 		<td>
 			4
@@ -218,7 +218,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:36 AM UTC
 		</td>
 		<td>
 			75
@@ -229,28 +229,12 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 	</tr>
 	<tr>
 		<td>
-			<a href="https://github.com/Jefino9488/MyProfileViews/tree/master/readme/980155167/year.md">
-				Personal-Bot-API
-			</a>
-		</td>
-		<td>
-			2026/12/4 12:48 PM UTC
-		</td>
-		<td>
-			18
-		</td>
-		<td>
-			<img alt="Response time graph" src="https://github.com/Jefino9488/MyProfileViews/raw/master/graph/980155167/small/year.png" height="20"> 80
-		</td>
-	</tr>
-	<tr>
-		<td>
 			<a href="https://github.com/Jefino9488/MyProfileViews/tree/master/readme/936421590/year.md">
 				Resume-Builder
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:00 AM UTC
+			2026/12/5 12:36 AM UTC
 		</td>
 		<td>
 			61
@@ -266,7 +250,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:36 AM UTC
 		</td>
 		<td>
 			5
@@ -282,7 +266,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:36 AM UTC
 		</td>
 		<td>
 			16
@@ -298,7 +282,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:36 AM UTC
 		</td>
 		<td>
 			28
@@ -314,7 +298,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:36 AM UTC
 		</td>
 		<td>
 			96
@@ -330,7 +314,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:48 PM UTC
+			2026/12/5 12:37 AM UTC
 		</td>
 		<td>
 			2
@@ -346,7 +330,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:49 PM UTC
+			2026/12/5 12:37 AM UTC
 		</td>
 		<td>
 			15
@@ -362,13 +346,13 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:00 AM UTC
+			2026/12/5 12:00 AM UTC
 		</td>
 		<td>
-			12148
+			12154
 		</td>
 		<td>
-			<img alt="Response time graph" src="https://github.com/FrameworksForge/MyProfileViews/raw/master/graph/954804522/small/year.png" height="20"> 50095
+			<img alt="Response time graph" src="https://github.com/FrameworksForge/MyProfileViews/raw/master/graph/954804522/small/year.png" height="20"> 50111
 		</td>
 	</tr>
 	<tr>
@@ -378,7 +362,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 			</a>
 		</td>
 		<td>
-			2026/12/4 12:49 PM UTC
+			2026/12/5 12:37 AM UTC
 		</td>
 		<td>
 			126
@@ -389,7 +373,7 @@ The project created and maintained by [gayanvoice](https://github.com/gayanvoice
 	</tr>
 </table>
 
-<small><i>Last updated on 2026/12/6 11:55 PM UTC</i></small>
+<small><i>Last updated on 2026/12/7 6:00 AM UTC</i></small>
 
 ## ✂️Copy and 📋 Paste
 ### Total Views Badge
